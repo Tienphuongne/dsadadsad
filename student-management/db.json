@@ -1,0 +1,26 @@
+{
+  "students": [
+    {
+      "id": "sv001",
+      "name": "Nguyễn Văn A",
+      "age": 20,
+      "email": "nguyenvana@example.com",
+      "image": "https://i.pravatar.cc/150?img=1"
+    },
+    {
+      "id": "sv002",
+      "name": "Trần Thị B",
+      "age": 21,
+      "email": "tranthib@example.com",
+      "image": "https://i.pravatar.cc/150?img=5"
+    },
+    {
+      "id": "sv003",
+      "name": "Lê Văn C",
+      "age": 19,
+      "email": "levanc@example.com",
+      "image": "https://i.pravatar.cc/150?img=8"
+    }
+  ]
+
+}
