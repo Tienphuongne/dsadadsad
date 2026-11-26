@@ -8,6 +8,10 @@ const router = createRouter({
       path: "/",
       name: "students",
       component: StudentView
+    },
+    {
+      path: "/students",
+      redirect: "/"
     }
   ]
 });

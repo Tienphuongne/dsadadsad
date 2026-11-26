@@ -20,7 +20,7 @@ const addStudent = async () => {
   }
   try {
     const { data } = await axios.post("http://localhost:3000/students", {
-      id: Date.now(),
+      id: String(Date.now()),
       name: students.name,
       age: students.age,
       email: students.email,
@@ -36,7 +36,7 @@ const addStudent = async () => {
     });
     alert("Thêm dữ liệu thành công");
 
-    // Cập nhật lại danh sách ở StudentList.vue
+    // Cập nhật lại danh sách ở List.vue
     await listRef.value?.loadStudents();
 
     return data;
@@ -51,7 +51,7 @@ const addStudent = async () => {
     <h2>Quản lý sinh viên</h2>
 
     <!-- Form thêm (dùng students & addStudent) -->
-    <div>
+    <div id="create-form">
       <input v-model="students.name" type="text" placeholder="Tên" />
       <input v-model="students.age" type="number" placeholder="Tuổi" />
       <input v-model="students.email" type="email" placeholder="Email" />
@@ -62,7 +62,7 @@ const addStudent = async () => {
     <hr />
 
     <!-- Component danh sách -->
-    <StudentList ref="listRef" @select="(item) => (selectedStudent = item)" />
+    <List ref="listRef" @select="(item) => (selectedStudent = item)" />
 
     <hr />
 
