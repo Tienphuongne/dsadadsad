@@ -3,7 +3,7 @@
     <header class="app-header">
       <div class="brand">
         <span class="brand-icon">SV</span>
-        <h1>Quản lý sinh viên</h1>
+        <h1>Quản lý sinh viên haha</h1>
       </div>
       <nav class="nav">
         <router-link to="/students" active-class="active">Danh sách</router-link>
